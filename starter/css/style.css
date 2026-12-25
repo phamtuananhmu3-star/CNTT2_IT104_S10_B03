@@ -20,7 +20,7 @@ h3 {
   font-family: Quicksand, Arial, sans-serif;
   color: #1f5f8b;
 }
-
+/* Phần đầu trang */
 .site-header {
   display: flex;
   gap: 16px;
